@@ -6,17 +6,7 @@ import Link from "next/link";
 import Hero from "@/components/hero/Hero";
 import NewsletterCTA from "@/components/blog/NewsletterCTA";
 
-const BLOG_POSTS = [
-  {
-    slug: "how-ai-is-stealing-music-from-artists",
-    title: "How AI Is Stealing Music: What Every Producer Needs to Know in 2026",
-    desc: "Discover how AI is stealing music from artists, the legal battles shaping the music industry, and what music producers can do to protect their creative work in the era of artificial intelligence.",
-    category: "AI & COPYRIGHT",
-    tags: ["AI", "COPYRIGHT", "LEGAL", "INDUSTRY INSIGHTS"],
-    image: "/images/ai_music_theft.jpeg",
-    date: "June 23, 2026",
-  }
-];
+import { BLOG_POSTS } from "@/data/blogPosts";
 
 export default function BlogClient() {
   const [searchQuery, setSearchQuery] = useState("");

@@ -718,20 +718,7 @@
 
 /* ── Blog Detail End Newsletter Section ── */
 .blog-detail-newsletter-section {
-  display: flex;
   justify-content: center;
-  padding: 3rem 1.5rem 4rem;
+  padding: 2rem 0;
 }
 
-.blog-detail-newsletter-card {
-  width: 100%;
-  max-width: 560px;
-  padding: 2.5rem 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-
-.blog-detail-newsletter-card .newsletter-form {
-  gap: 1rem;
-}

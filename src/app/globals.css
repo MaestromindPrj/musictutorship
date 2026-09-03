@@ -816,6 +816,27 @@ ul, ol {
   white-space: nowrap;
 }
 
+/* Card Terms & Conditions */
+.card-terms-text {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.72rem;
+  color: #777777;
+  letter-spacing: 0.3px;
+  line-height: 1.4;
+}
+
+.card-terms-text a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.card-terms-text a:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+
 /* Testimonial Section Responsiveness */
 @media (max-width: 991px) {
   .testimonials-grid {

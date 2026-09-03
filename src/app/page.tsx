@@ -220,6 +220,9 @@ export default function Home() {
                     ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
 
               <div className="program-card card-featured reveal" style={{ transitionDelay: "0.25s" }}>
@@ -259,6 +262,9 @@ export default function Home() {
                     ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
 
            
@@ -297,6 +303,9 @@ export default function Home() {
                    ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
             </div>
           </div>

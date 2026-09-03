@@ -70,6 +70,9 @@ export default function CoursesClient() {
                     ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
 
               {/* Bootcamp */}
@@ -110,6 +113,9 @@ export default function CoursesClient() {
                     ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
               <div className="program-card" style={{ transitionDelay: "0.4s" }}>
                 <span className="card-badge-premium">PREMIUM TIER</span>
@@ -146,6 +152,9 @@ export default function CoursesClient() {
                     ENQUIRE NOW
                   </Link>
                 </div>
+                <p className="card-terms-text">
+                  <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+                </p>
               </div>
             </div>
           </div>

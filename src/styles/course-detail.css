@@ -100,6 +100,25 @@
   opacity: 0.85;
 }
 
+.course-detail-terms {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+.course-detail-terms a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.course-detail-terms a:hover {
+  color: #111;
+  text-decoration: underline;
+}
+
 @media (max-width: 768px) {
 
   .course-detail-hero {
@@ -293,6 +312,25 @@
 .course-cta-secondary:hover {
   background: #111;
   color: #fff;
+}
+
+.course-cta-terms {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+.course-cta-terms a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.course-cta-terms a:hover {
+  color: #111;
+  text-decoration: underline;
 }
 
 @media (max-width: 768px) {

@@ -70,6 +70,10 @@ export default function mastery() {
             APPLY NOW
           </a>
 
+          <p className="course-detail-terms">
+            <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+          </p>
+
         </div>
       </section>
 
@@ -176,6 +180,10 @@ export default function mastery() {
                 BACK TO COURSES
               </Link>
             </div>
+
+            <p className="course-cta-terms">
+              <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
+            </p>
           </div>
 
         </div>

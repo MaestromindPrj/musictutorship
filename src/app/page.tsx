@@ -44,22 +44,24 @@ const testimonials = [
     name: "Sarwina",
     title: "Personalised Mentorship ",
     avatar: "S"
+  }
+];
+
+const videoTestimonials = [
+  {
+    id: 1,
+    youtubeId: "5QXrdnPD3x8",
+    title: "Student Testimonial 1"
   },
   {
-    id: 6,
-    quote: "The advanced studio setup and professional workflows gave me a clear perspective on modern music making. Highly recommended!",
-    name: "Vikram",
-    title: "Advanced Production Course",
-    avatar: "V",
-    videoUrl: "/videos/testimonial1.mp4"
+    id: 2,
+    youtubeId: "kyK_FtthUkY",
+    title: "Student Testimonial 2"
   },
   {
-    id: 7,
-    quote: "Learning here was a game changer for my mixes. The personalized feedback during the 1-on-1 mentorship sessions is invaluable.",
-    name: "Arjun",
-    title: "Personalized Mentorship",
-    avatar: "A",
-    videoUrl: "/videos/testimonial2.mp4"
+    id: 3,
+    youtubeId: "2H5MWS6S1eE",
+    title: "Student Testimonial 3"
   }
 ];
 
@@ -128,8 +130,7 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
 
-  const textTestimonials = testimonials.filter(t => !t.videoUrl);
-  const videoTestimonials = testimonials.filter(t => t.videoUrl);
+  const textTestimonials = testimonials;
 
 
   return (
@@ -188,7 +189,7 @@ export default function Home() {
             <div className="programs-grid">
              
               <div className="program-card reveal" style={{ transitionDelay: "0.1s" }}>
-                <span className="card-badge" style={{backgroundColor:"#3b46e4", color:"#ffffff"}}>MOST ENROLLED</span>
+                <span className="card-badge">MOST ENROLLED</span>
                 <span className="card-overline">01 / FOUNDATION</span>
                 <h3 className="card-title">Complete Music Production Mastery Course</h3>
                 <p className="card-subtitle">From Beginner to Advanced</p>
@@ -226,7 +227,7 @@ export default function Home() {
               </div>
 
               <div className="program-card card-featured reveal" style={{ transitionDelay: "0.25s" }}>
-                <span className="card-badge">POPULAR CHOICE</span>
+                <span className="card-badge" style={{backgroundColor:"#3b46e4", color:"#ffffff"}}>POPULAR CHOICE</span>
                 <span className="card-overline">02 / INTENSIVE</span>
                 <h3 className="card-title">Producer Transformation Path</h3>
                 <p className="card-subtitle">From Intermediate to Advanced</p>
@@ -397,7 +398,16 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="testimonial-videos-grid reveal" style={{ marginTop: '40px', display: 'grid', gap: '32px', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
+          <div 
+            className="testimonial-videos-grid reveal" 
+            style={{ 
+              marginTop: '48px', 
+              display: 'grid', 
+              gap: '24px', 
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              justifyContent: 'center'
+            }}
+          >
             {videoTestimonials.map((t, idx) => (
               <div 
                 key={t.id} 
@@ -405,54 +415,27 @@ export default function Home() {
                 style={{ 
                   overflow: 'hidden', 
                   position: 'relative', 
-                  backgroundColor: '#111', 
+                  backgroundColor: '#000', 
                   boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
-                  height: '750px',
-                  width: '100%'
+                  borderRadius: '16px',
+                  aspectRatio: '9 / 16',
+                  width: '100%',
+                  maxWidth: '350px',
+                  margin: '0 auto'
                 }}
               >
-                <div className="testimonial-video-container" style={{ width: '100%', height: '100%', position: 'relative' }}>
-                  <video
-                    src={t.videoUrl}
-                    loop
-                    muted
-                    playsInline
-                    className="testimonial-video"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                    onMouseEnter={(e) => {
-                      const video = e.currentTarget;
-                      video.muted = false;
-                      video.play().catch(() => {});
-                    }}
-                    onMouseLeave={(e) => {
-                      const video = e.currentTarget;
-                      video.pause();
-                    }}
-                    onClick={(e) => {
-                      const video = e.currentTarget;
-                      if (video.requestFullscreen) {
-                        video.requestFullscreen();
-                      } else if ((video as any).webkitRequestFullscreen) {
-                        (video as any).webkitRequestFullscreen();
-                      }
-                    }}
-                  />
-                  <div className="video-playback-overlay video-overlay" style={{ pointerEvents: 'none', position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.3)', transition: 'opacity 0.3s ease' }}>
-                    <div className="video-play-btn" style={{ width: '60px', height: '60px', borderRadius: '50%', backgroundColor: 'rgba(255,255,255,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', backdropFilter: 'blur(4px)' }}>
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
-                        <polygon points="6 3 20 12 6 21 6 3" />
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-                <style jsx>{`
-                  .testimonial-video-container .video-overlay {
-                    opacity: 1;
-                  }
-                  .testimonial-video-container:hover .video-overlay {
-                    opacity: 0;
-                  }
-                `}</style>
+                <iframe
+                  src={`https://www.youtube.com/embed/${t.youtubeId}`}
+                  title={t.title || `Student Testimonial ${idx + 1}`}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    border: 'none',
+                    display: 'block'
+                  }}
+                />
               </div>
             ))}
           </div>

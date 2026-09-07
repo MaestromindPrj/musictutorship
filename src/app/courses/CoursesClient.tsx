@@ -38,7 +38,7 @@ export default function CoursesClient() {
             <div className="programs-grid">
               {/* Mastery Course */}
               <div className="program-card" style={{ transitionDelay: "0.1s" }}>
-                <span className="card-badge" style={{backgroundColor:"#3b46e4", color:"#ffffff"}}>MOST ENROLLED</span>
+                <span className="card-badge">MOST ENROLLED</span>
                 <span className="card-overline">01 / FOUNDATION</span>
                 <h3 className="card-title">Complete Music Production Mastery Course</h3>
                 <p className="card-subtitle">From Beginner to Advanced</p>
@@ -77,7 +77,7 @@ export default function CoursesClient() {
 
               {/* Bootcamp */}
               <div className="program-card card-featured" style={{ transitionDelay: "0.25s" }}>
-                <span className="card-badge">POPULAR CHOICE</span>
+                <span className="card-badge" style={{backgroundColor:"#3b46e4", color:"#ffffff"}}>POPULAR CHOICE</span>
                 <span className="card-overline">02 / INTENSIVE</span>
                 <h3 className="card-title">Producer Transformation Path</h3>
                 <p className="card-subtitle">From Intermediate to Advanced</p>

@@ -101,7 +101,7 @@ export default function CoursesClient() {
                         </svg>
                       </span>
                     </span>
-                    4 Months + Internship
+                    4 Months + 1 Official song release
                   </li>
                 </ul>
                 

@@ -25,7 +25,7 @@ export default function bootcamp() {
               />
 
               <div>
-                <h3>4 Months + Internship</h3>
+                <h3>4 Months + 1 Official song release</h3>
                 <span>Duration</span>
               </div>
             </div>

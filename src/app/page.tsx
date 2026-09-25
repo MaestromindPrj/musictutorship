@@ -251,7 +251,7 @@ export default function Home() {
                       </svg>
                     </span>
                     </span>
-                    4 Months + Internship
+                    4 Months + 1 Official song release
                   </li>
                 </ul>
                 

@@ -7,7 +7,7 @@ export default function mentorship() {
       <section className="course-detail-hero">
         <div className="container">
 
-          <span className="course-detail-overline">
+          <span className="course-detail-overline course-detail-overline--premium">
             PREMIUM MENTORSHIP
           </span>
 

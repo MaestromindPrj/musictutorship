@@ -799,6 +799,21 @@ ul, ol {
   font-weight: 700;
 }
 
+/* Card start date note */
+.card-start-text {
+  margin-top: auto;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.3px;
+}
+
+.card-start-text + .card-buttons-row {
+  margin-top: 0;
+}
+
 /* Card buttons row (side-by-side with gap) */
 .card-buttons-row {
   display: flex;

@@ -8,8 +8,8 @@ export default function mastery() {
       <section className="course-detail-hero">
         <div className="container">
 
-          <span className="course-detail-overline">
-            POPULAR CHOICE
+          <span className="course-detail-overline course-detail-overline--enrolled">
+            MOST ENROLLED
           </span>
 
           <h1 className="course-detail-title">
@@ -56,7 +56,7 @@ export default function mastery() {
               />
 
               <div>
-                <h3>15 Students Per Batch</h3>
+                <h3>25+ Students Per Batch</h3>
                 <span>Class Size</span>
               </div>
             </div>

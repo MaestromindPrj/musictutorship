@@ -50,7 +50,7 @@ export default function CoursesClient() {
                         <circle cx="5" cy="5" r="4.5" stroke="currentColor" />
                       </svg>
                     </span>
-                    25 students per batch
+                    25+ students per batch
                   </li>
                   <li className="card-list-item">
                     <span className="card-list-icon">
@@ -62,6 +62,7 @@ export default function CoursesClient() {
                   </li>
                 </ul>
                 
+                <p className="card-start-text">Starts in Feb-Mar 2027</p>
                 <div className="card-buttons-row">
                   <Link href="/courses/mastery" className="btn-card-ghost">
                     LEARN MORE

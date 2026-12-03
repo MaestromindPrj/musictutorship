@@ -7,6 +7,10 @@ export default function bootcamp() {
       <section className="course-detail-hero">
         <div className="container">
 
+          <span className="course-detail-overline course-detail-overline--popular">
+            POPULAR CHOICE
+          </span>
+
           <h1 className="course-detail-title">
             Producer Transformation Path
           </h1>

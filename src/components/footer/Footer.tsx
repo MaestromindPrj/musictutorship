@@ -24,7 +24,7 @@ export default function Footer() {
                 <Link href="/about">About Me</Link>
               </li>
               <li className="footer-list-item">
-                <Link href="/courses">Courses</Link>
+                <Link href="/courses">Our Programs</Link>
               </li>
               <li className="footer-list-item">
                 <Link href="/blog">Blog</Link>
@@ -36,7 +36,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <span className="footer-title">OUR COURSES</span>
+            <span className="footer-title">OUR PROGRAMS</span>
             <ul className="footer-list">
               <li className="footer-list-item">
                 <Link href="/courses/mastery">

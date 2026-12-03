@@ -13,7 +13,7 @@ interface NavLink {
 const NAV_LINKS: NavLink[] = [
   { label: "HOME", href: "/" },
   { label: "ABOUT ME", href: "/about" },
-  { label: "COURSES", href: "/courses" },
+  { label: "OUR PROGRAMS", href: "/courses" },
   { label: "BLOG", href: "/blog" },
   { label: "CONTACT US", href: "/contact" },
 ];

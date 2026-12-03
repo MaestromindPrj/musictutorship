@@ -213,7 +213,7 @@ export default function Home() {
                   </li>
                 </ul>
                 
-                <p className="card-start-text">Starts in Feb-Mar 2027</p>
+                <p className="card-start-text"><i>Starts in Feb 2027</i></p>
                 <div className="card-buttons-row">
                   <Link href="/courses/mastery" className="btn-card-ghost">
                     LEARN MORE

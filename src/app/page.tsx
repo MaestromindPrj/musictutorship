@@ -47,7 +47,12 @@ const testimonials = [
   }
 ];
 
-const videoTestimonials = [
+const videoTestimonials: {
+  id: number;
+  youtubeId?: string;
+  videoUrl?: string;
+  title: string;
+}[] = [
   {
     id: 1,
     youtubeId: "5QXrdnPD3x8",
@@ -55,12 +60,12 @@ const videoTestimonials = [
   },
   {
     id: 2,
-    youtubeId: "kyK_FtthUkY",
+    videoUrl: "/videos/testimonial1.mp4",
     title: "Student Testimonial 2"
   },
   {
     id: 3,
-    youtubeId: "2H5MWS6S1eE",
+    videoUrl: "/videos/testimonial2.mp4",
     title: "Student Testimonial 3"
   }
 ];
@@ -425,18 +430,34 @@ export default function Home() {
                   margin: '0 auto'
                 }}
               >
-                <iframe
-                  src={`https://www.youtube.com/embed/${t.youtubeId}`}
-                  title={t.title || `Student Testimonial ${idx + 1}`}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  style={{
-                    width: '100%',
-                    height: '100%',
-                    border: 'none',
-                    display: 'block'
-                  }}
-                />
+                {t.videoUrl ? (
+                  <video
+                    src={`${t.videoUrl}#t=0.001`}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    aria-label={t.title || `Student Testimonial ${idx + 1}`}
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover',
+                      display: 'block'
+                    }}
+                  />
+                ) : (
+                  <iframe
+                    src={`https://www.youtube.com/embed/${t.youtubeId}`}
+                    title={t.title || `Student Testimonial ${idx + 1}`}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      border: 'none',
+                      display: 'block'
+                    }}
+                  />
+                )}
               </div>
             ))}
           </div>

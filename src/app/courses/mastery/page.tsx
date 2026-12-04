@@ -1,10 +1,14 @@
 
 import "../../../styles/course-detail.css";
 import Link from "next/link";
+import CourseScrollProgress, {
+  CourseHeroScrollCue,
+} from "@/components/courses/CourseScrollProgress";
 
 export default function mastery() {
   return (
     <>
+      <CourseScrollProgress />
       <section className="course-detail-hero">
         <div className="container">
 
@@ -74,10 +78,12 @@ export default function mastery() {
             <Link href="/terms-of-services">*Terms &amp; Conditions applied</Link>
           </p>
 
+          <CourseHeroScrollCue />
+
         </div>
       </section>
 
-      <section className="curriculum-section">
+      <section id="curriculum" className="curriculum-section">
         <div className="container">
 
           <div className="curriculum-header">
